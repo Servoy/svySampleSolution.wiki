@@ -15,7 +15,7 @@ Solex
 
 ### Add Columns
 
-![Add Column] (https://content.screencast.com/users/paronne/folders/Jing/media/60832ee2-9f0f-4bd2-99c5-850ac83bc347/2020-01-09_1728.png)
+![Add Column](https://content.screencast.com/users/paronne/folders/Jing/media/60832ee2-9f0f-4bd2-99c5-850ac83bc347/2020-01-09_1728.png)
 
 Add 3 columns to the grid:
 - productname
