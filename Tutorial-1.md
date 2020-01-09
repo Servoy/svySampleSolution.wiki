@@ -5,9 +5,11 @@ In this step of the tutorial, you will become familiar with some of the Servoy b
 Solex
 - go to step 1 for introduction
 
-Create Form
+1. Create Form
 - explain datasource
 - explain extend
+
+![Create Form](https://content.screencast.com/users/paronne/folders/Jing/media/d0b9cfc6-57f4-4512-863b-66a5becf4347/2020-01-09_1712.png)
 
 Override Elements
 (+/duplicate)
