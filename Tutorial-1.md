@@ -2,20 +2,25 @@
 
 In this step of the tutorial, you will become familiar with some of the Servoy basics. You will build a product catalog and learn how to build a form having a feature rich grid, format data, derive calculated data.
 
+## Introduction
 Solex
+- Active solution
 - go to step 1 for introduction
 
-1. Create Form
+## Create Form
 - explain datasource
 - explain extend
 
-![Create Form](https://content.screencast.com/users/paronne/folders/Jing/media/d0b9cfc6-57f4-4512-863b-66a5becf4347/2020-01-09_1712.png)
+![Create Form](https://content.screencast.com/users/paronne/folders/Jing/media/d4d0c449-0aa1-4ea8-8d8d-c03e76edbd47/2020-01-09_1721.png)
 
-Override Elements
-(+/duplicate)
+### Add Columns
 
-Populate Grid
-- add columns
+![Add Column] (https://content.screencast.com/users/paronne/folders/Jing/media/60832ee2-9f0f-4bd2-99c5-850ac83bc347/2020-01-09_1728.png)
+
+Add 3 columns to the grid:
+- productname
+- related categoryname
+- supplier's companyname
 
 Add Menu Entry
 
