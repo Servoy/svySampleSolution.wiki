@@ -55,13 +55,16 @@ function loadMenuItems() {
 }
 ```
 
-Column properties
+### Column properties
+
 
 Format Data
 - column format
 - datasource format !?!? (future reference to Format)
 
 Calculation ?
+
+### Editable columns
 
 EXTRA
 - How to build a table from scratch
