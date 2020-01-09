@@ -13,6 +13,10 @@ Solex
 
 ![Create Form](https://content.screencast.com/users/paronne/folders/Jing/media/d4d0c449-0aa1-4ea8-8d8d-c03e76edbd47/2020-01-09_1721.png)
 
+### Set title text
+
+![Title Text](https://content.screencast.com/users/paronne/folders/Jing/media/511cb15f-6c1e-4201-984f-1c6fc9043801/2020-01-09_1740.png)
+
 ### Add Columns
 
 ![Add Column](https://content.screencast.com/users/paronne/folders/Jing/media/60832ee2-9f0f-4bd2-99c5-850ac83bc347/2020-01-09_1728.png)
@@ -22,7 +26,34 @@ Add 3 columns to the grid:
 - related categoryname
 - supplier's companyname
 
-Add Menu Entry
+### Add Menu Item
+
+Edit __mainNavMenu__ form's script: edit the function __loadMenuItems__. 
+You can place the new Product menu at any position; in this sample is placed as 2nd menu option right after the Home menu entry.
+
+```
+function loadMenuItems() {
+	...
+
+	// HOME
+	menuItem = new Object();
+	menuItem.id = "homeDashboard";
+	menuItem.text = "DASHBOARD"
+	menuItem.iconStyleClass = "fa fa-th-large";
+	menuItems.push(menuItem);
+	
+	// PRODUCTS
+	menuItem = new Object();
+	menuItem.id = "productsTableView";
+	menuItem.text = "PRODUCTS"
+	menuItem.iconStyleClass = "fas fa-shopping-basket";
+	menuItems.push(menuItem);
+
+	// CUSTOMERS
+	....
+
+}
+```
 
 Column properties
 
