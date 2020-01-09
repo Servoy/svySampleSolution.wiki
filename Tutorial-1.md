@@ -57,13 +57,27 @@ function loadMenuItems() {
 
 ### Column properties
 
+Add 3 more columns to the grid:
+- unitprice : format 
+- quantity per unit categoryname
+- units in stock: 
+  - format
+  - styleClassDataprovider
 
-Format Data
-- column format
-- datasource format !?!? (future reference to Format)
-
-Calculation ?
-
+```
+function unitsInStockIcon() {
+	
+	if (!unitsinstock) {
+		return "btn-label-danger font-weight-bold";
+	} else if (unitsinstock < 10) {
+		return "btn-label-warning font-weight-bold";
+	} else if (unitsinstock > 20) {
+		return "btn-label-success font-weight-bold";
+	} else {
+		return "btn-label-info font-weight-bold";
+	}
+}
+```
 ### Editable columns
 
 EXTRA
