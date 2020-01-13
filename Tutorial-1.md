@@ -82,8 +82,11 @@ The suppliers Valuelist will resolve the dataprovider value, supplierid, to the 
 
 ### Edit Main Menu
 
-Edit __mainNavMenu__ form's script: edit the function __loadMenuItems__. 
-You can place the new Product menu at any position; in this sample is placed as 2nd menu option right after the Home menu entry.
+The Form is now ready to be accessed to visualize the product catalog. Let’s add a new entry into the main menu.
+The main menu is a Sidenav Element of the Servoy Form _mainNavMenu_. Most of the application developed requires a menu that can be populated and manipulated dynamically; the menu can be indeed populated dynamically with a simple script.
+
+In the SolutionExplorer right click the mainNavMenu Form and select ‘Open in Script Editor’ to edit the Form’s script.
+The base function _loadMenuItems_ of the _mainNavMenu_ Form returns a list of menu items; edit the function loadMenuItems to include the new Product menu item. You can place the new Product menu item at any position; in this sample is placed as 2nd menu item right after the Home menu entry.
 
 ```
 function loadMenuItems() {
@@ -108,3 +111,9 @@ function loadMenuItems() {
 
 }
 ```
+
+### Launch the Client
+
+You can click __Launch NG Client__ to see the result of your work. Click the newly created PRODUCTS menu option to see in action your new product catalog.
+
+You have performed few simple steps to get that far. Let's make few more simple and enhance your catalog.
