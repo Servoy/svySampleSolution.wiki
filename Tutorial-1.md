@@ -38,7 +38,7 @@ Finally click on Finish, you will be prompted to the Servoy Form Editor. The For
 
 In your productsTableView, editable in the Form Editor, you will see with red dotted borders the Form’s Elements inherited from the baseTableAdvanced Form. 
 
-:information_source: _A Form Element is an instance of a UI Component ( a reusable and encapsulated UI component with an unique behavior and appearance ). Every Element is configurable in the Form Editor Properties pane. Let’s now change the title of your new Form to something better suitable. The Label Component is a simple component which can display any text value. _
+:information_source: _A Form Element is an instance of a UI Component ( a reusable and encapsulated UI component with an unique behavior and appearance ). Every Element is configurable in the Form Editor Properties pane. Let’s now change the title of your new Form to something better suitable. The Label Component is a simple component which can display any text value._
 
 Click onto the “Title” Element and change the Property text value from Title to Products Catalog.
 
