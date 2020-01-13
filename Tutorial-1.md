@@ -117,3 +117,43 @@ function loadMenuItems() {
 You can click __Launch NG Client__ to see the result of your work. Click the newly created PRODUCTS menu option to see in action your new product catalog.
 
 You have performed few simple steps to get that far. Let's make few more simple and enhance your catalog.
+
+## Other Column Properties
+
+Is very simple to enhance your product catalog with nice extra features. In the following steps you will learn how to format columns, advanced filtering, conditional styling,and editable cells.
+
+### Format Data
+Add more Columns onto the Table with relevant information: Unit Price, Quantity per Unit and Units in Stock. Format the the value of the unit price and the units in stock using the Column’s Format Property.
+
+Add new Column for Unit Price:
+* Pick unitprice as the dataprovider of the Column.
+* Set the headerTitle value to “Unit Price”.
+* Set the Column Format value to ¤#.00 will format the values showing the currency sign and 2 decimals values.
+* Change the Column Width Property to 100; default it’s width to 100 pixels reducing unused column space.
+* Give the Column an unique id, price, which will make it easily recognizable for you.
+
+Add new Column for Quantity per Unit:
+* Pick quantityperunit as the dataprovider of the Column.
+* Set the headerTitle value to “Quantity p/u”.
+* Give the Column an unique id, quantityperunit, which will make it easily recognizable for you.
+
+Add new Column for Quantity per Unit:
+* Pick unitsinstock as the dataprovider of the Column.
+* Set the headerTitle value to “Units in Stock”.
+* Set the Column Format value to #,### will format the values using a group separator.
+* Change the Column Width Property to 80; default it’s width to 80 pixels reducing unused column space.
+* Give the Column an unique id, unitsinstock, which will make it easily recognizable for you.
+
+### Column Filters
+
+In the base Form, which your productsTableView is extending, the Table Element is already connected with the Advanced Filter Component. Therefore enabling Column filter via the FilterType property will enable the advanced filter for those columns. 
+
+:information_source: Note the advanced filters applied by the end-user will be persisted and restored at the next login for the same user.
+
+Select the following Columns in Table and set the Column Property filterType as suggested below:
+
+* Productname: set filterType to TEXT
+* Category: set filterType to TEXT
+* Supplier: set filterType to TEXT
+* Price: set filterType to NUMBER
+* Unitsinstock: set filterType to NUMBER
