@@ -23,9 +23,9 @@ When a Datasource is set for your form, it allows your form and the elements in 
 
 Let’s select as Datasource of your form the products table from the example_data database. You will be able to view the product’s catalog via binding with the product’s table.
 
-Thirdly, let the newly created Form extend the existing Form baseTableAdvanced. Such base Form has been created in the sample solution with the intent to be used as an extendable “template” for the grid interfaces created in the sample solution. It will offer base interface and base functionalities providing consistent look & feel and features across all grid interfaces. 
+Thirdly, let the newly created Form **extend** the existing Form _baseTableAdvanced_. Such base Form has been created in the sample solution with the intent to be used as an extendable “template” for the grid interfaces created in the sample solution. It will offer base interface and base functionalities providing consistent look & feel and features across all grid interfaces. 
 
-Servoy highly encourages reusability and extendability. Any Servoy Form can be extended and used at your best ; moreover, in the extended Form instance you will be able to modify and augment the base interface and base functionalities; as much as reusability is highly valuable, a high level of flexibility is also important in order to accomplish what a complex application may require.
+Servoy highly encourages reusability and extendability. Any Servoy Form can be extended and used at your best convenience; moreover, in the extended Form instance you will be able to modify and augment the base interface and base functionalities; as much as reusability is highly valuable, a high level of flexibility is also important in order to accomplish what a complex application may require.
 
 ![Create Form](https://content.screencast.com/users/paronne/folders/Jing/media/d4d0c449-0aa1-4ea8-8d8d-c03e76edbd47/2020-01-09_1721.png)
 
