@@ -148,7 +148,7 @@ Add new Column for Quantity per Unit:
 
 In the base Form, which your productsTableView is extending, the Table Element is already connected with the Advanced Filter Component. Therefore enabling Column filter via the FilterType property will enable the advanced filter for those columns. 
 
-:information_source: Note the advanced filters applied by the end-user will be persisted and restored at the next login for the same user.
+:information_source: _Note the advanced filters applied by the end-user will be persisted and restored at the next login for the same user._
 
 Select the following Columns in Table and set the Column Property filterType as suggested below:
 
