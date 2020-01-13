@@ -15,17 +15,20 @@ When creating a Form you need to enter an unique Form name. You can choose any f
 
 **NOTE**: Despite the fact that you can choose any name, it is recommended to use the same naming of this tutorial since objects name will be referenced in future steps.
 
+**Form Name**<br/>
 First, to create a new Form right-click the active Solution in the Solution Explorer pane and select “Create new form”. Enter productsTableView as the form name.
 
-Secondly pick a **Datasource** for the form. The Datasource is an optional property of the form; as the name suggests a Datasource is a source of data. It can be an SQL table, a view or any other source of data (e.g. the result-set of a Web Service).
+**DataSource**<br/>
+Secondly pick a Datasource for the form. The Datasource is an optional property of the form; as the name suggests a Datasource is a source of data. It can be an SQL table, a view or any other source of data (e.g. the result-set of a Web Service).
 
-When a Datasource is set for your form, it allows your form and the elements in it to bind to the Datasource data. By doing this, you can select its columns, calculations and aggregations as a "data provider" on form elements, so that record (a data entry item) values are automatically displayed and synchronized between the application and the source of data.
+:information_source: _When a Datasource is set for your form, it allows your form and the elements in it to bind to the Datasource data. By doing this, you can select its columns, calculations and aggregations as a "data provider" on form elements, so that record (a data entry item) values are automatically displayed and synchronized between the application and the source of data._
 
 Let’s select as Datasource of your form the products table from the example_data database. You will be able to view the product’s catalog via binding with the product’s table.
 
-Thirdly, let the newly created Form **extend** the existing Form _baseTableAdvanced_. Such base Form has been created in the sample solution with the intent to be used as an extendable “template” for the grid interfaces created in the sample solution. It will offer base interface and base functionalities providing consistent look & feel and features across all grid interfaces. 
+**Extends**<br/>
+Thirdly, let the newly created Form extend the existing Form _baseTableAdvanced_. Such base Form has been created in the sample solution with the intent to be used as an extendable “template” for the grid interfaces created in the sample solution. It will offer base interface and base functionalities providing consistent look & feel and features across all grid interfaces. 
 
-Servoy highly encourages reusability and extendability. Any Servoy Form can be extended and used at your best convenience; moreover, in the extended Form instance you will be able to modify and augment the base interface and base functionalities; as much as reusability is highly valuable, a high level of flexibility is also important in order to accomplish what a complex application may require.
+:information_source: _Servoy highly encourages reusability and extendability. Any Servoy Form can be extended and used at your best convenience; moreover, in the extended Form instance you will be able to modify and augment the base interface and base functionalities; as much as reusability is highly valuable, a high level of flexibility is also important in order to accomplish what a complex application may require._
 
 ![Create Form](https://content.screencast.com/users/paronne/folders/Jing/media/d4d0c449-0aa1-4ea8-8d8d-c03e76edbd47/2020-01-09_1721.png)
 
@@ -33,7 +36,11 @@ Finally click on Finish, you will be prompted to the Servoy Form Editor. The For
 
 ### Set title text
 
-In your productsTableView, editable in the Form Editor, you will see with red dotted borders the Form’s Elements inherited from the baseTableAdvanced Form. A Form Element is an instance of a UI Component ( a reusable and encapsulated UI component with an unique behavior and appearance ). Every Element is configurable in the Form Editor Properties pane. Let’s now change the title of your new Form to something better suitable. The Label Component is a simple component which can display any text value. Click onto the “Title” Element and change the Property text value from Title to Products Catalog.
+In your productsTableView, editable in the Form Editor, you will see with red dotted borders the Form’s Elements inherited from the baseTableAdvanced Form. 
+
+:information_source: _A Form Element is an instance of a UI Component ( a reusable and encapsulated UI component with an unique behavior and appearance ). Every Element is configurable in the Form Editor Properties pane. Let’s now change the title of your new Form to something better suitable. The Label Component is a simple component which can display any text value. _
+
+Click onto the “Title” Element and change the Property text value from Title to Products Catalog.
 
 
 ![Title Text](https://content.screencast.com/users/paronne/folders/Jing/media/511cb15f-6c1e-4201-984f-1c6fc9043801/2020-01-09_1740.png)
