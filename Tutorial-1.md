@@ -15,29 +15,65 @@ When creating a Form you need to enter an unique Form name. You can choose any f
 
 **NOTE**: Despite the fact that you can choose any name, it is recommended to use the same naming of this tutorial since objects name will be referenced in future steps.
 
+First, to create a new Form right-click the active Solution in the Solution Explorer pane and select “Create new form”. Enter productsTableView as the form name.
+
 Secondly pick a **Datasource** for the form. The Datasource is an optional property of the form; as the name suggests a Datasource is a source of data. It can be an SQL table, a view or any other source of data (e.g. the result-set of a Web Service).
 
 When a Datasource is set for your form, it allows your form and the elements in it to bind to the Datasource data. By doing this, you can select its columns, calculations and aggregations as a "data provider" on form elements, so that record (a data entry item) values are automatically displayed and synchronized between the application and the source of data.
 
-Let’s select as Datasource of your form the products table from the example_data database. You will be able to view the product’s catalog via binding.
+Let’s select as Datasource of your form the products table from the example_data database. You will be able to view the product’s catalog via binding with the product’s table.
 
+Thirdly, let the newly created Form extend the existing Form baseTableAdvanced. Such base Form has been created in the sample solution with the intent to be used as an extendable “template” for the grid interfaces created in the sample solution. It will offer base interface and base functionalities providing consistent look & feel and features across all grid interfaces. 
+
+Servoy highly encourages reusability and extendability. Any Servoy Form can be extended and used at your best ; moreover, in the extended Form instance you will be able to modify and augment the base interface and base functionalities; as much as reusability is highly valuable, a high level of flexibility is also important in order to accomplish what a complex application may require.
 
 ![Create Form](https://content.screencast.com/users/paronne/folders/Jing/media/d4d0c449-0aa1-4ea8-8d8d-c03e76edbd47/2020-01-09_1721.png)
 
+Finally click on Finish, you will be prompted to the Servoy Form Editor. The Form Editor is a graphical user interface that allows users to quickly and easily create and modify Servoy Forms without the need for manual coding. In the following steps you will edit the productsTableView Form so you can build your product catalog.
+
 ### Set title text
+
+In your productsTableView, editable in the Form Editor, you will see with red dotted borders the Form’s Elements inherited from the baseTableAdvanced Form. A Form Element is an instance of a UI Component ( a reusable and encapsulated UI component with an unique behavior and appearance ). Every Element is configurable in the Form Editor Properties pane. Let’s now change the title of your new Form to something better suitable. The Label Component is a simple component which can display any text value. Click onto the “Title” Element and change the Property text value from Title to Products Catalog.
+
 
 ![Title Text](https://content.screencast.com/users/paronne/folders/Jing/media/511cb15f-6c1e-4201-984f-1c6fc9043801/2020-01-09_1740.png)
 
-### Add Columns
+
+### Grid's Column
+
+Is now time to start modeling the UI for your product catalog; the base Form already has a Table Element which you can use to display the list of products. The Form created is bound to the product Datasource; you can add Columns in the Table element and set the data binding for each single Column.
+
+Search for “Data Grid” in the Form’s Editor Palette, drag the column from the Palette onto the Table Element in Form. Set the Column bindings in the Properties pane.
+The first Column in Table will display the Product Name:
+* Pick the dataprovider of the Column; select productname.
+* Set the headerTitle value to “Product”.
+* Give the Column an unique id, productname, which will make it easily recognizable for you.
+
 
 ![Add Column](https://content.screencast.com/users/paronne/folders/Jing/media/60832ee2-9f0f-4bd2-99c5-850ac83bc347/2020-01-09_1728.png)
 
-Add 3 columns to the grid:
-- productname
-- related categoryname
-- supplier's companyname
 
-### Add Menu Item
+### Related Column
+
+Add another Column onto the Table. The second Column will display the product’s Category type. Note, each product record has a categoryid which points to the id of the related Datasource categories. You can use the Relation object products_to_categories and bind the second Column to the related category’s name.
+
+* Pick the dataprovider of the 2nd Column; select products_to_categories.categoryname.
+* Set the headerTitle value to “Category”.
+* Give the Column an unique id, categoryname, which will make it easily recognizable for you.
+
+
+### Column with Valuelist
+
+Add a third Column onto the Table to display the product’s supplier name. As like the categoryid, each product record has a supplierid pointing to the id of the related Datasource supplier. In the 2nd Column you have already used the relation object to display related values in grid. Let’s now learn something new and let’s use the suppliers Valuelist pattern to resolve the supplierid into the supplier’s name.
+
+* Pick the dataprovider of the 3rd Column; select supplierid.
+* Pick the Column’s valuelist: select suppliers.
+* Set the headerTitle value to “Supplier”.
+* Give the Column an unique id, suppliername, which will make it easily recognizable for you.
+
+The suppliers Valuelist will resolve the dataprovider value, supplierid, to the translated display value.
+
+### Edit Main Menu
 
 Edit __mainNavMenu__ form's script: edit the function __loadMenuItems__. 
 You can place the new Product menu at any position; in this sample is placed as 2nd menu option right after the Home menu entry.
@@ -65,31 +101,3 @@ function loadMenuItems() {
 
 }
 ```
-
-### Column properties
-
-Add 3 more columns to the grid:
-- unitprice : format 
-- quantity per unit categoryname
-- units in stock: 
-  - format
-  - styleClassDataprovider
-
-```
-function unitsInStockIcon() {
-	
-	if (!unitsinstock) {
-		return "btn-label-danger font-weight-bold";
-	} else if (unitsinstock < 10) {
-		return "btn-label-warning font-weight-bold";
-	} else if (unitsinstock > 20) {
-		return "btn-label-success font-weight-bold";
-	} else {
-		return "btn-label-info font-weight-bold";
-	}
-}
-```
-### Editable columns
-
-EXTRA
-- How to build a table from scratch
