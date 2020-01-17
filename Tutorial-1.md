@@ -90,6 +90,9 @@ The Form is now ready to be accessed to visualize the product catalog. Let’s a
 The main menu is a Sidenav Element of the Servoy Form _mainNavMenu_. Most of the application developed requires a menu that can be populated and manipulated dynamically; the menu can be indeed populated dynamically with a simple script.
 
 In the SolutionExplorer right click the mainNavMenu Form and select ‘Open in Script Editor’ to edit the Form’s script.
+
+![Open Form Scripting](https://content.screencast.com/users/paronne/folders/Jing/media/22795e89-8276-42b5-8f54-32cfdecf84af/2020-01-17_1417.png)
+
 The base function _loadMenuItems_ of the _mainNavMenu_ Form returns a list of menu items; edit the function loadMenuItems to include the new Product menu item. You can place the new Product menu item at any position; in this sample is placed as 2nd menu item right after the Home menu entry.
 
 ```
