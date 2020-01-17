@@ -4,7 +4,7 @@ In this step of the tutorial, you will become familiar with some of the Servoy b
 
 ## Introduction
 
-The Servoy sample solution is the starting point for this tutorial. You will be walked through how the solution has been built creating new screens with new features learning the basic Servoy techniques.
+The Servoy sample solution is the starting point for this tutorial. You will be walked through how the solution has been built creating new user interfaces, new features, learning the basic Servoy techniques.
 Make sure your environment is properly setup to start this journey. You will need the Servoy sample database and the Servoy Sample solution to be your active solution.
 You can follow the [tutorial-0](https://github.com/Servoy/svySampleSolution/wiki/Tutorial-0) to setup your environment.
 
