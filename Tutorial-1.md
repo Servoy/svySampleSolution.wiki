@@ -8,6 +8,8 @@ The Servoy sample solution is the starting point for this tutorial. You will be 
 Make sure your environment is properly setup to start this journey. You need the Servoy sample database and the Servoy Sample solution to be your active solution.
 You can follow the [tutorial-0](https://github.com/Servoy/svySampleSolution/wiki/Tutorial-0) to setup your environment.
 
+![Initial Setup](https://content.screencast.com/users/paronne/folders/Jing/media/cc5ed5f5-1c9b-4aca-8f20-85f934ad85d3/2020-01-17_1412.png)
+
 ## Create Form
 
 You will now create the product catalog as your first grid Form. A Servoy **Form** is the object end-users can interact with in your application. You can compose your user interface using 1 or more Forms; you can nest Forms into each other and interchange them dynamically as the user operates with your application.
