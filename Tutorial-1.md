@@ -153,7 +153,11 @@ Add new Column for Quantity per Unit:
 
 ### Column Filters
 
-In the base Form, which your productsTableView is extending, the Table Element is already connected with the Advanced Filter Component. Therefore enabling Column filter via the FilterType property will enable the advanced filter for those columns. 
+In Servoy there are multiple ways to filter data. To start with let’s use the default configuration of the Toolbar Filter Component.
+
+:information_source: _The Toolbar Filter Component provides out-of-the-box modern UX patterns to filter data in a grid; is also extensible allowing customizations and other UX patterns and filter types._
+
+In the base Form, which your productsTableView is extending, the Table Element is already connected with the Toolbar Filter Component. Column filter is enabled via the FilterType property; set the FilterType for the column and will be available in the filter toolbar.
 
 :information_source: _Note the advanced filters applied by the end-user will be persisted and restored at the next login for the same user._
 
