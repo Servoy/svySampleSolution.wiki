@@ -2,6 +2,8 @@
 
 In this step of the tutorial, you will become familiar with some of the Servoy basics. You will build a product catalog and learn how to build a form having a feature rich grid, format data, derive calculated data.
 
+![Product Catalog](https://content.screencast.com/users/paronne/folders/Jing/media/2f18e54c-e430-47d3-a0b8-c91630ba5fe3/2020-01-17_1415.png)
+
 ## Introduction
 
 The Servoy sample solution is the starting point for this tutorial. You will be walked through how the solution has been built creating new user interfaces, new features, learning the basic Servoy techniques.
