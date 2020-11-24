@@ -148,7 +148,7 @@ Add new Column for Quantity per Unit:
 * Set the headerTitle value to “Quantity p/u”.
 * Give the Column an unique id, quantityperunit, which will make it easily recognizable for you.
 
-Add new Column for Quantity per Unit:
+Add new Column for Units in Stock:
 * Pick unitsinstock as the dataprovider of the Column.
 * Set the headerTitle value to “Units in Stock”.
 * Set the Column Format value to #,### will format the values using a group separator.
