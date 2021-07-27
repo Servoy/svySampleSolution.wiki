@@ -191,32 +191,6 @@ Edit the category column as follow:
 - Change the selected dataprovider from products_to_categories.categoryid to categoryid.
 - Pick the Column’s valuelist: select the valuelist categories.
 
-### Editable Columns
-
-_“Can I edit data directly in the grid ?”_
-
-_“Of course you can !”_
-
-You can enable inline grid editing in the Table component by setting the EditType Property of each editable column. As end-user you can double click into any editable cell and start editing straight away; use the Tab key of your keyboard to move to the next editable cell.
-
-Select the following Columns in Table and set the Column Property editType as suggested below:
-
-* Productname: set editType to TEXTFIELD
-* Supplier: set editType to COMBOBOX
-* Price: set editType to TEXTFIELD
-* Unitsinstock: set editType to TEXTFIELD
-
-Note the supplier will use the Valuelist Column Property, which you have already set before, to populate the list of available options the end user can select from for the supplier field.
-
-What about the product’s category ? Similarly to the supplier field, you would like the end-user to pick one of the existing categories. Let’s change the category Column so that you can use the COMBOBOX editType as is being used for the supplier Column.
-
-Edit the category column as follow:
-* Change the selected dataprovider from products_to_categories.categoryid to categoryid
-* Pick the Column’s valuelist: select categories
-* Set editType to COMBOBOX
-
-Once you have made all fields editable launch the application and click the “add” button in the top-right corner of your product catalog and enter a new product in catalog.
-
 ### Launch the Client
 
 You can click __Launch NG Client__ to see the result of your work. Click the newly created PRODUCTS menu option to see in action your new product catalog.
